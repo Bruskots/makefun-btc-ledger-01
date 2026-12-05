@@ -38,11 +38,13 @@ answer is `{"action":"hold"}` or `{"action":"buy","pct":N}` or
 
 ## Practice-window result
 
-On the kit's practice window (1–4 Dec 2026, exact replay): score **1.0442**,
-final BTC **1.0650**, worst drawdown **1.95%**, 3 trades. On the flat first
-half, on the window reversed, and on the window mirrored it makes no trade at
-all and keeps exactly 1.0000; on a rally followed by a smooth round trip back
-down it scores 1.0302 where buy-and-hold scores 0.894.
+On the kit's practice window (1–4 Dec 2026), graded with the kit's own
+grader over two executions (reproduced byte for byte): score **1.0442**,
+final BTC **1.0650**, worst drawdown **1.95%**, 3 trades, 0 rejected
+decisions. On the flat first half, on the window reversed, and on the window
+mirrored it makes no trade at all and keeps exactly 1.0000; on a rally
+followed by a smooth round trip back down it scores 1.0302 where
+buy-and-hold scores 0.894.
 
 ## License
 

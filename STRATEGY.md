@@ -59,8 +59,12 @@ give the same answers.
 
 ## Measured behaviour (practice window, 1–4 Dec 2026, exact replay)
 
+Verified with the kit's own grader (`grade-local`, two executions,
+reproduced byte for byte):
+
 - Full window: score **1.0442**, final BTC **1.0650**, worst drawdown **1.95%**,
-  **3 trades** (one buy per asset, no sells — the rally ran to the end).
+  **3 trades** (one buy per asset, no sells — the rally ran to the end),
+  0 rejected decisions.
 - Flat first half, reversed window, mirrored window, flat days alone:
   score **1.0000, 0 trades** — it does not lose money where there is no trend.
 - Rally alone (the third day): score **1.0415**.
